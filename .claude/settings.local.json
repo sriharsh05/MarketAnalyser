@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed -i '' -E 's/, learn: \"https:\\\\/\\\\/trailhead[^\"]*\"//' tools/config/skills_taxonomy.yaml)",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(python3 -)",
+      "Bash(osascript -e 'tell application \"Microsoft PowerPoint\" *)",
+      "Bash(../../.venv/bin/pip install *)",
+      "Bash(../../.venv/bin/python -c ' *)",
+      "Read(//Users/sriharsh.gampa/Library/Containers/com.microsoft.Powerpoint/Data/**)",
+      "Bash(osascript -e 'with timeout of 150 seconds *)",
+      "Bash(rm -f '~$Skill_Trends_2026-10-18.pptx')",
+      "Bash(qlmanage -t -s 1400 -o . Skill_Trends_2026-10-18.pptx)",
+      "Bash(../../.venv/bin/python -)",
+      "Bash(.venv/bin/python tools/build_deck.py)",
+      "Bash(.venv/bin/python .tmp/preview.py .tmp/deck/Skill_Trends_2026-10-18.pptx)",
+      "Bash(.venv/bin/python tools/run_weekly.py --dry-run --skip-collect)",
+      "Bash(../.venv/bin/python -c ' *)",
+      "Bash(plutil -lint tools/launchd/com.skilltrends.weekly.plist)",
+      "Bash(.venv/bin/python -m pyflakes tools/*.py)",
+      "Bash(.venv/bin/python -m py_compile tools/*.py)",
+      "Bash(.venv/bin/python -)",
+      "Bash(.venv/bin/python tools/google_auth.py)",
+      "Bash(RUN_DATE=2026-10-18 ../.venv/bin/python update_history_sheet.py push)",
+      "Bash(sed -i '' 's|    sent = \\\\[s for s in a\\\\[\"skills\"\\\\] if s.get\\(\"sentiment\"\\) is not None\\\\]\\\\[:14\\\\]|    sent = [s for s in a[\"skills\"] if s.get\\(\"sentiment\"\\) is not None\\\\n            and s[\"category\"] != \"Business \\\\& Soft Skills\"][:14]|' build_deck.py)",
+      "Bash(RUN_DATE=2026-10-18 ../.venv/bin/python build_charts.py)",
+      "Bash(RUN_DATE=2026-10-18 ../.venv/bin/python build_deck.py)",
+      "Bash(../.venv/bin/python run_weekly.py)",
+      "Bash(../.venv/bin/python build_charts.py)",
+      "Bash(sed -i '' 's|^SW, SH = Inches\\(13.333\\), Inches\\(7.5\\)$|SW, SH = Inches\\(13.333\\), Inches\\(7.5\\)\\\\nSOFT = \"Business \\\\& Soft Skills\"|' build_deck.py)",
+      "Bash(../.venv/bin/python build_deck.py)",
+      "Read(//dev/**)",
+      "Bash(../.venv/bin/python publish_to_drive.py)",
+      "Bash(sed -i '' 's|<key>Hour</key><integer>7</integer>|<key>Hour</key><integer>10</integer>|; s|Mondays 07:00 local|Mondays 10:00 local|' tools/launchd/com.skilltrends.weekly.plist)",
+      "Bash(sed -i '' 's|Scheduling \\(macOS launchd, Mondays 07:00\\)|Scheduling \\(macOS launchd, Mondays 10:00\\)|' workflows/weekly_skill_trends.md)",
+      "Read(//Users/sriharsh.gampa/Library/LaunchAgents/**)",
+      "Bash(launchctl list *)",
+      "Bash(../.venv/bin/python collect_youtube.py --limit 2)",
+      "Read(//Users/sriharsh.gampa/Desktop/Tools/**)"
+    ]
+  }
+}

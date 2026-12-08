@@ -1,0 +1,176 @@
+# What each collector pulls on a weekly run. Edit freely; no code changes needed.
+# Quota notes live in workflows/weekly_skill_trends.md.
+
+lookback_days: 7          # content window for searchable sources
+
+youtube:
+  # Each query = 1 search.list call = 100 quota units (10,000/day). Keep <= 50.
+  max_results_per_query: 25
+  fetch_transcripts: true
+  max_transcripts: 60      # transcripts are free but IP-throttled; cap them
+  queries:
+    - salesforce agentforce
+    - salesforce data cloud
+    - salesforce developer career
+    - salesforce admin career
+    - salesforce architect
+    - lightning web components tutorial
+    - apex salesforce
+    - salesforce flow
+    - mulesoft
+    - tableau dashboard tutorial   # bare "tableau" returns mostly French art/sports videos
+    - salesforce certification 2026
+    - ai agents tutorial
+    - llm engineering
+    - rag tutorial
+    - mcp server
+    - prompt engineering career
+    - data engineering roadmap
+    - dbt snowflake
+    - databricks
+    - kubernetes tutorial
+    - aws certification
+    - azure certification
+    - devops roadmap
+    - software engineer skills 2026
+    - tech jobs market
+    - most in demand tech skills
+    - cybersecurity career
+    - python for data
+    - typescript react
+    - system design interview
+
+medium:
+  tags:
+    - salesforce
+    - salesforce-development
+    - agentforce
+    - salesforce-admin
+    - lightning-web-components
+    - apex
+    - mulesoft
+    - artificial-intelligence
+    - generative-ai
+    - llm
+    - ai-agents
+    - data-engineering
+    - machine-learning
+    - devops
+    - kubernetes
+    - aws
+    - software-engineering
+    - careers
+    - tech-careers
+    - programming
+
+devto:
+  per_page: 50
+  tags:
+    - salesforce
+    - ai
+    - llm
+    - machinelearning
+    - dataengineering
+    - devops
+    - kubernetes
+    - aws
+    - career
+    - webdev
+    - python
+    - typescript
+    - security
+
+reddit:
+  limit_per_sub: 100        # top posts from the past week
+  subreddits:
+    - salesforce
+    - SalesforceDeveloper
+    - SalesforceCareerQuestions
+    - cscareerquestions
+    - ExperiencedDevs
+    - dataengineering
+    - MachineLearning
+    - LocalLLaMA
+    - devops
+    - aws
+    - ITCareerQuestions
+
+hackernews:
+  hits_per_query: 50
+  queries:
+    - salesforce
+    - agentforce
+    - AI agents
+    - LLM
+    - MCP
+    - data engineering
+    - kubernetes
+    - hiring
+  whos_hiring: true        # parse the latest "Ask HN: Who is hiring?" thread
+
+stackexchange:
+  pagesize: 100
+  lookback_days: 30       # Q&A volume has collapsed since AI assistants; a week is too sparse
+  sites:
+    salesforce: [lightning-web-components, apex, flow, agentforce, data-cloud, soql, integration]
+    stackoverflow: [python, typescript, reactjs, kubernetes, amazon-web-services, langchain, large-language-model, apache-spark, dbt, snowflake-cloud-data-platform, salesforce]
+
+jobs:
+  queries:
+    - salesforce developer
+    - salesforce administrator
+    - salesforce architect
+    - salesforce consultant
+    - mulesoft developer
+    - machine learning engineer
+    - ai engineer
+    - data engineer
+    - devops engineer
+    - cloud engineer
+    - software engineer
+    - security engineer
+  adzuna:
+    countries: [us, gb, in]   # https://developer.adzuna.com/docs/search
+    results_per_page: 50
+    pages_per_query: 1
+  usajobs:
+    enabled: true
+  remotive: true
+  arbeitnow: true
+  remoteok: true
+
+github:
+  topics:
+    - salesforce
+    - agentforce
+    - lwc
+    - apex
+    - ai-agents
+    - llm
+    - mcp
+    - rag
+    - langchain
+    - dbt
+    - kubernetes
+    - terraform
+
+google_trends:
+  enabled: true
+  geo: ""                  # "" = worldwide
+  timeframe: today 3-m
+  keyword_groups:          # max 5 per group (Google Trends limit)
+    - [Agentforce, Salesforce Data Cloud, MuleSoft, Salesforce Flow, Salesforce Apex]   # first group = Salesforce chart
+    - [AI agents, RAG, Model Context Protocol, LangChain, prompt engineering]
+    - [Databricks, Snowflake, dbt, Kubernetes, Terraform]
+    - [Tableau, Power BI, Looker]  # Tableau's volume flattens other Salesforce lines, so it lives here
+
+blogs_rss:
+  max_entries_per_feed: 30
+  feeds:
+    salesforceben: https://www.salesforceben.com/feed/
+    sf_developers: https://developer.salesforce.com/blogs/feed
+    sf_admins: https://admin.salesforce.com/feed
+    sf_news: https://www.salesforce.com/news/feed/
+    unofficialsf: https://unofficialsf.com/feed/
+    the_new_stack: https://thenewstack.io/feed/
+    infoq: https://feed.infoq.com/

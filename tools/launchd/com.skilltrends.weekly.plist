@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Weekly skill-trends run, Mondays 10:00 local. Install: see workflows/weekly_skill_trends.md -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.skilltrends.weekly</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/sriharsh.gampa/Desktop/Tools/Market Analysis/.venv/bin/python</string>
+    <string>/Users/sriharsh.gampa/Desktop/Tools/Market Analysis/tools/run_weekly.py</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/sriharsh.gampa/Desktop/Tools/Market Analysis/tools</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key><integer>1</integer>
+    <key>Hour</key><integer>10</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/tmp/skilltrends.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/skilltrends.err.log</string>
+</dict>
+</plist>

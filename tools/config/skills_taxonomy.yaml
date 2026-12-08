@@ -1,0 +1,153 @@
+# Canonical skills -> aliases (case-insensitive, matched on word boundaries).
+# Keep aliases specific: ambiguous words ("go", "flow", "r") must be qualified.
+# Prefix an alias with "=" to match it case-sensitively (e.g. "=React" skips the verb "react").
+# `learn` = one recommended starting resource; `cert` = related certification.
+# Add new skills here when they show up on the "Emerging terms" slide.
+
+Salesforce Platform:
+  - {name: Agentforce, aliases: [agentforce, einstein copilot, agent builder, atlas reasoning engine, agentforce agents], cert: "Salesforce Certified Agentforce Specialist"}
+  - {name: Data Cloud, aliases: [data cloud, salesforce data cloud, data 360, customer data platform salesforce, salesforce cdp, genie data cloud], cert: "Salesforce Certified Data Cloud Consultant"}
+  - {name: Einstein / Salesforce AI, aliases: [einstein gpt, einstein ai, einstein trust layer, prompt builder, model builder, einstein studio], cert: "Salesforce Certified AI Associate"}
+  - {name: Apex, aliases: [apex, apex triggers, apex classes, batch apex, queueable apex, apex code], cert: "Platform Developer I"}
+  - {name: Lightning Web Components, aliases: [lightning web components, lwc, lightning web component], cert: "Platform Developer I"}
+  - {name: Aura Components, aliases: [aura components, aura component, lightning aura]}
+  - {name: Visualforce, aliases: [visualforce]}
+  - {name: Salesforce Flow, aliases: [salesforce flow, flow builder, screen flow, record-triggered flow, record triggered flow, flow orchestration, salesforce flows], cert: "Platform App Builder"}
+  - {name: SOQL / SOSL, aliases: [soql, sosl]}
+  - {name: Salesforce Admin, aliases: [salesforce admin, salesforce administrator, salesforce administration], cert: "Salesforce Certified Platform Administrator"}
+  - {name: Salesforce Architect, aliases: [salesforce architect, technical architect, cta salesforce, application architect, system architect salesforce], cert: "Salesforce Certified Technical Architect"}
+  - {name: Sales Cloud, aliases: [sales cloud], cert: "Sales Cloud Consultant"}
+  - {name: Service Cloud, aliases: [service cloud], cert: "Service Cloud Consultant"}
+  - {name: Experience Cloud, aliases: [experience cloud, community cloud, salesforce communities], cert: "Experience Cloud Consultant"}
+  - {name: Marketing Cloud, aliases: [marketing cloud, marketing cloud engagement, ampscript, journey builder], cert: "Marketing Cloud Email Specialist"}
+  - {name: Marketing Cloud Account Engagement, aliases: [pardot, account engagement, marketing cloud account engagement]}
+  - {name: Commerce Cloud, aliases: [commerce cloud, b2b commerce, b2c commerce, salesforce commerce]}
+  - {name: Revenue Cloud / CPQ, aliases: [salesforce cpq, revenue cloud, revenue lifecycle management, steelbrick], cert: "CPQ Specialist"}
+  - {name: Field Service, aliases: [field service lightning, salesforce field service]}
+  - {name: Industry Clouds, aliases: [financial services cloud, health cloud, manufacturing cloud, nonprofit cloud, public sector solutions, omnistudio, vlocity, industries cloud]}
+  - {name: OmniStudio, aliases: [omnistudio, omniscript, flexcard, dataraptor, integration procedure]}
+  - {name: MuleSoft, aliases: [mulesoft, anypoint platform, dataweave, mule 4], cert: "MuleSoft Certified Developer"}
+  # "tableau" alone is French for painting/board/panel (YouTube is full of it), so it is listed under
+  # `ambiguous` and only counts when a `context` word appears in the same text.
+  - {name: Tableau, aliases: [tableau next, tableau pulse, crm analytics, tableau crm, einstein analytics, tableau desktop, tableau server, tableau cloud, tableau prep, tableau public], ambiguous: [tableau], context: [power bi, powerbi, looker, qlik, spotfire, dashboard, dashboards, data visualization, data visualisation, dataviz, data viz, bi tool, bi tools, business intelligence, analytics, data analyst, data analysis, sql, excel, python, salesforce, data cloud, data 360, agentforce, slack, mulesoft], cert: "Tableau Desktop Specialist"}
+  - {name: Slack Platform, aliases: [slack app, slack api, slack platform, slack workflow builder, slack bolt]}
+  - {name: Heroku, aliases: [heroku]}
+  - {name: Salesforce DevOps, aliases: [devops center, salesforce dx, sfdx, sf cli, copado, gearset, flosum, scratch org, unlocked package, salesforce devops], cert: "Salesforce DevOps (Copado) cert"}
+  - {name: Salesforce Integration, aliases: [platform events, change data capture, salesforce rest api, salesforce bulk api, named credentials, external services, pub/sub api]}
+  - {name: Salesforce Security & Shield, aliases: [salesforce shield, sharing rules, permission sets, field level security, salesforce security]}
+  - {name: Salesforce Certifications, aliases: [salesforce certification, salesforce certified, trailhead, superbadge]}
+
+AI & ML:
+  - {name: AI Agents, aliases: [ai agents, ai agent, agentic ai, agentic, multi-agent, autonomous agents, agent orchestration], learn: "https://www.deeplearning.ai/short-courses/"}
+  - {name: Generative AI, aliases: [generative ai, genai, gen ai]}
+  - {name: LLMs, aliases: [llm, llms, large language model, large language models]}
+  - {name: Prompt Engineering, aliases: [prompt engineering, prompt design, prompting techniques]}
+  - {name: RAG, aliases: [rag, retrieval augmented generation, retrieval-augmented generation, graphrag]}
+  - {name: Model Context Protocol (MCP), aliases: [model context protocol, mcp server, mcp servers, mcp], learn: "https://modelcontextprotocol.io"}
+  - {name: Vector Databases, aliases: [vector database, vector db, pinecone, weaviate, qdrant, pgvector, chroma db, chromadb, milvus]}
+  - {name: Embeddings, aliases: [embeddings, embedding model, semantic search]}
+  - {name: Fine-tuning, aliases: [fine-tuning, fine tuning, finetuning, lora, qlora, rlhf, dpo training]}
+  - {name: LLM Evaluation, aliases: [llm evaluation, llm evals, evals, llm-as-a-judge, llm as a judge, ai evaluation]}
+  - {name: LangChain / LangGraph, aliases: [langchain, langgraph, langsmith]}
+  - {name: LlamaIndex, aliases: [llamaindex, llama index]}
+  - {name: CrewAI / AutoGen, aliases: [crewai, autogen, ag2, openai agents sdk, agents sdk]}
+  - {name: Claude / Anthropic, aliases: ["=Claude", anthropic, claude code]}
+  - {name: OpenAI / GPT, aliases: [openai, chatgpt, gpt-4, gpt-4o, gpt-5, gpt4, gpt5, codex]}
+  - {name: Gemini, aliases: ["=Gemini", google gemini, vertex ai]}
+  - {name: Open-source LLMs, aliases: [llama 3, llama 4, mistral, qwen, deepseek, ollama, vllm, open-source llm, open source llm, local llm]}
+  - {name: AI Coding Assistants, aliases: [github copilot, cursor ai, cursor ide, copilot, ai coding, vibe coding, windsurf, ai pair programming]}
+  - {name: Machine Learning, aliases: [machine learning, ml engineer, ml engineering, scikit-learn, sklearn, xgboost]}
+  - {name: Deep Learning, aliases: [deep learning, neural network, neural networks, transformers architecture]}
+  - {name: PyTorch, aliases: [pytorch]}
+  - {name: TensorFlow, aliases: [tensorflow, keras]}
+  - {name: Hugging Face, aliases: [hugging face, huggingface]}
+  - {name: MLOps, aliases: [mlops, llmops, model deployment, mlflow, kubeflow, model monitoring]}
+  - {name: Computer Vision, aliases: [computer vision, opencv, image recognition, yolo]}
+  - {name: NLP, aliases: [nlp, natural language processing, spacy]}
+  - {name: AI Governance & Safety, aliases: [ai governance, responsible ai, ai safety, ai ethics, eu ai act, guardrails, ai risk]}
+  - {name: Data Science, aliases: [data science, data scientist, statistical modeling, a/b testing]}
+
+Data:
+  - {name: SQL, aliases: [sql, postgresql, postgres, mysql, t-sql, plsql, pl/sql]}
+  - {name: Data Engineering, aliases: [data engineering, data engineer, data pipelines, data pipeline, etl, elt]}
+  - {name: Apache Spark, aliases: [apache spark, pyspark, spark sql, spark streaming]}
+  - {name: Databricks, aliases: [databricks, delta lake, unity catalog]}
+  - {name: Snowflake, aliases: [snowflake, snowpark, snowflake cortex]}
+  - {name: dbt, aliases: [dbt, data build tool, dbt core, dbt cloud]}
+  - {name: Apache Airflow, aliases: [airflow, apache airflow, dagster, prefect]}
+  - {name: Kafka / Streaming, aliases: [kafka, apache kafka, confluent, kinesis, flink, apache flink, event streaming]}
+  - {name: BigQuery, aliases: [bigquery, big query]}
+  - {name: Data Lakehouse, aliases: [lakehouse, data lakehouse, apache iceberg, iceberg tables, delta tables]}
+  - {name: Power BI, aliases: [power bi, powerbi, dax]}
+  - {name: Data Visualization, aliases: [data visualization, dashboards, looker, looker studio]}
+  - {name: Data Modeling, aliases: [data modeling, data modelling, dimensional modeling, star schema, data warehouse, data warehousing]}
+  - {name: Data Governance, aliases: [data governance, data quality, data catalog, master data management, mdm, data privacy, gdpr]}
+  - {name: Pandas, aliases: [pandas, polars, numpy]}
+  - {name: NoSQL, aliases: [mongodb, dynamodb, cassandra, nosql, redis, elasticsearch, opensearch]}
+  - {name: Analytics Engineering, aliases: [analytics engineering, analytics engineer, semantic layer]}
+
+Cloud & DevOps:
+  - {name: AWS, aliases: [aws, amazon web services, ec2, s3 bucket, aws lambda, bedrock, sagemaker], cert: "AWS Solutions Architect Associate"}
+  - {name: Azure, aliases: [azure, microsoft azure, azure openai, azure devops], cert: "AZ-104 / AZ-305"}
+  - {name: Google Cloud, aliases: [gcp, google cloud, google cloud platform], cert: "Google Associate Cloud Engineer"}
+  - {name: Kubernetes, aliases: [kubernetes, k8s, eks, aks, gke, helm], cert: "CKA / CKAD"}
+  - {name: Docker, aliases: [docker, containers, containerization, dockerfile]}
+  - {name: Terraform / IaC, aliases: [terraform, infrastructure as code, iac, opentofu, pulumi, cloudformation, bicep], cert: "HashiCorp Terraform Associate"}
+  - {name: CI/CD, aliases: [ci/cd, cicd, ci cd, github actions, jenkins, gitlab ci, argocd, argo cd, continuous integration, continuous delivery]}
+  - {name: DevOps, aliases: [devops, devops engineer]}
+  - {name: Platform Engineering, aliases: [platform engineering, internal developer platform, backstage, developer experience, devex]}
+  - {name: SRE / Observability, aliases: [sre, site reliability, observability, prometheus, grafana, datadog, opentelemetry, splunk, new relic]}
+  - {name: Serverless, aliases: [serverless, cloud functions, azure functions]}
+  - {name: Linux, aliases: [linux, bash scripting, shell scripting, unix]}
+  - {name: Git, aliases: [git, github, gitlab, version control]}
+  - {name: FinOps, aliases: [finops, cloud cost optimization, cloud cost]}
+  - {name: Networking, aliases: [computer networking, network engineering, network engineer, tcp/ip, dns, load balancer, ccna, vpc]}
+
+Security:
+  - {name: Cybersecurity, aliases: [cybersecurity, cyber security, infosec, information security, security engineer], cert: "CompTIA Security+"}
+  - {name: Cloud Security, aliases: [cloud security, cspm, cnapp, cloud security posture], cert: "CCSK / AWS Security Specialty"}
+  - {name: Identity & Access, aliases: [iam, identity and access management, okta, oauth, oauth2, sso, single sign-on, saml, zero trust]}
+  - {name: AppSec / DevSecOps, aliases: [appsec, application security, devsecops, owasp, sast, dast, penetration testing, pentesting, threat modeling]}
+  - {name: SOC / Incident Response, aliases: [soc analyst, incident response, siem, threat hunting, threat detection]}
+  - {name: Compliance, aliases: [soc 2, soc2, iso 27001, hipaa, pci dss, fedramp, nist]}
+
+Languages & Frameworks:
+  - {name: Python, aliases: [python, python3, fastapi, django, flask]}
+  - {name: JavaScript, aliases: [javascript, es6, node.js, nodejs, node js]}
+  - {name: TypeScript, aliases: [typescript]}
+  - {name: React, aliases: ["=React", reactjs, react.js, next.js, nextjs, react native]}
+  - {name: Angular / Vue, aliases: [angular, vue, vue.js, vuejs, svelte, sveltekit]}
+  - {name: Java, aliases: [java, spring boot, springboot, spring framework, jvm]}
+  - {name: Kotlin, aliases: [kotlin]}
+  - {name: C# / .NET, aliases: ["c#", .net, dotnet, asp.net, .net core]}
+  - {name: Go, aliases: [golang, go lang, go programming]}
+  - {name: Rust, aliases: ["=Rust", rustlang, rust programming]}
+  - {name: C / C++, aliases: ["c++", cpp]}
+  - {name: Swift / iOS, aliases: ["=Swift", swiftui, ios development]}
+  - {name: Android, aliases: [android, jetpack compose]}
+  - {name: Flutter, aliases: [flutter, dart]}
+  - {name: PHP, aliases: [php, laravel]}
+  - {name: Ruby, aliases: [ruby on rails, ruby developer, ruby programming]}
+  - {name: Scala, aliases: [scala]}
+  - {name: R, aliases: [r programming, rstats, rstudio, tidyverse]}
+  - {name: GraphQL, aliases: [graphql]}
+  - {name: REST APIs, aliases: [rest api, rest apis, restful, api design, openapi, api development]}
+  - {name: Microservices, aliases: [microservices, microservice, event-driven architecture, event driven architecture]}
+  - {name: System Design, aliases: [system design, distributed systems, scalability, software architecture]}
+  - {name: Web Assembly, aliases: [webassembly, wasm]}
+  - {name: HTML / CSS, aliases: [html, css, tailwind, tailwindcss, html5]}
+  - {name: Testing & QA, aliases: [unit testing, test automation, selenium, playwright, cypress, jest, pytest, qa automation, tdd]}
+
+Business & Soft Skills:
+  - {name: Communication, aliases: [communication skills, stakeholder management, presentation skills, storytelling]}
+  - {name: Leadership, aliases: [leadership, people management, engineering manager, mentoring, mentorship]}
+  - {name: Product Management, aliases: [product management, product manager, product owner, roadmapping]}
+  - {name: Agile / Scrum, aliases: [agile, scrum, kanban, safe agile, jira, scrum master]}
+  - {name: Business Analysis, aliases: [business analysis, business analyst, requirements gathering, process mapping, user stories]}
+  - {name: Project Management, aliases: [project management, pmp, project manager, program management]}
+  - {name: Problem Solving, aliases: [problem solving, critical thinking, analytical skills]}
+  - {name: Consulting, aliases: [consulting, solution consultant, pre-sales, presales, solutions engineer, sales engineer]}
+  - {name: Change Management, aliases: [change management, user adoption, digital transformation]}
+  - {name: Domain Knowledge, aliases: [domain knowledge, industry knowledge, fintech, healthcare it, insurance domain]}
+  - {name: Personal Branding, aliases: [personal branding, networking events, linkedin profile, portfolio projects, open source contributions]}
+  - {name: Remote Collaboration, aliases: [remote work, async communication, distributed teams]}
